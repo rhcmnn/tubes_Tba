@@ -92,7 +92,7 @@ Sebuah file dinyatakan **DITERIMA** jika semua tokennya dikenali, dan **DITOLAK*
 
 | Nama | GitHub |
 | --- | --- |
-| Aminur Rochmman  | [commitrahh](https://github.com/commitrahh) |
+| Aminur Rochmman  | [rhcmnn](https://github.com/rhcmnn) |
 | Rheinhardt Aylla Irawan | [rheinhrdt](https://github.com/rheinhrdt) |
 | Andi Raja Rasikh Yuddin | [a-ndir](https://github.com/a-ndir) |
 
