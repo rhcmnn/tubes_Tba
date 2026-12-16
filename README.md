@@ -86,6 +86,17 @@ Sebuah file dinyatakan **DITERIMA** jika semua tokennya dikenali, dan **DITOLAK*
 | File | Hasil |
 |---|---|
 | `testcases/acc.cpp` | DITERIMA, semua token valid |
+
+
+## 👥 Author
+
+| Nama | GitHub |
+| --- | --- |
+| Aminur Rochmman  | [commitrahh](https://github.com/commitrahh) |
+| Rheinhardt Aylla Irawan | [rheinhrdt](https://github.com/rheinhrdt) |
+| Andi Raja Rasikh Yuddin | [a-ndir](https://github.com/a-ndir) |
+
+Mahasiswa S1 Informatika, Telkom University.
 | `testcases/rej.cpp` | DITOLAK, ada token `Invalid` |
 
 Catatan: karena DFA belum punya aturan untuk keyword, kata seperti `int` dan `return` dikenali sebagai `Variable`. Simbol seperti `{`, `}`, dan `#include` belum didukung sehingga dianggap `Invalid`.
