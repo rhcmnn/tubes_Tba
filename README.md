@@ -3,3 +3,4 @@
 
 
 File splitter dirancang untuk membagi (split) string input menjadi beberapa komponen. String tersebut kemudian dicek apakah dapat diterima oleh mesin atau ditolak.
+HAI
