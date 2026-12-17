@@ -1,5 +1,4 @@
-#  Tugas Besar Mata Kuliah Teori Bahasa dan Automata  
-#             Universitas Telkom Surabaya             
+#  Tugas Besar Mata Kuliah Teori Bahasa dan Automata               
 Penjelasan masing-masing file:
 
 dfa.go — Mendefinisikan tipe token (Variable, Integer, AssignOp, ArithOp, Delimiter, Invalid) serta fungsi transisi dan validasi DFA untuk mengenali setiap jenis token.
