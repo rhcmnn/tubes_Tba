@@ -77,7 +77,7 @@ Sebuah file dinyatakan **DITERIMA** jika semua tokennya dikenali, dan **DITOLAK*
 | `splitter.go` | Fungsi pemecah string (tahap 1) |
 | `dfa.go` | Definisi kelima DFA dan fungsi Multi-DFA (tahap 2) |
 | `go.mod` | Konfigurasi module Go |
-| `testcases/` | Contoh file input (`acc.cpp` untuk yang diterima, `rej.cpp` untuk yang ditolak) |
+| `testcases/` | Contoh file input (`acc.cpp` untuk yang diterima. |
 | `docs/` | Dokumen laporan: `rancangan_dfa.pdf` dan `hasil_run.pdf` |
 
 ## Hasil Pengujian
